@@ -11,6 +11,10 @@ For example, if you are working as a team and each of the developers in the team
 
 welcome to start and PR.
 
+[nginx]: https://nginx.org/
+[nginx-config]: http://nginx.org/en/docs/beginners_guide.html "nginx Beginner’s Guide"
+[node]: https://nodejs.org "Node.js"
+
 ## Documentation
 
 * <http://hiproxy.org/>
